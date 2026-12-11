@@ -6,7 +6,7 @@ O Doce Carolla é um projeto de cardápio digital desenvolvido para uma confeita
 
 Mais do que uma página de apresentação, o projeto representa a aplicação prática de tecnologias web na construção de uma solução para uma necessidade real de um pequeno negócio.
 
- Acesse o projeto em produção: https://cardapiodoce.vercel.app/
+ Acesse o projeto em produção: https://cardapiodocecarolla.vercel.app/
 
 ⸻
 
